@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Filament\Books\BusinessComplianceSupplyResource\Pages;
+
+use App\Filament\Books\BusinessComplianceSupplyResource;
+use Filament\Resources\Pages\EditRecord as BasePage;
+
+class EditRecord extends BasePage
+{
+    protected static string $resource = BusinessComplianceSupplyResource::class;
+}
